@@ -1,0 +1,7 @@
+sources:
+  - name: Demo             # logical name for the source
+    schema: Demo_schema   # actual schema in your warehouse
+    database: demo # optional; needed if you use multiple DBs
+    tables:
+      - name: bike
+      - name: weather  
